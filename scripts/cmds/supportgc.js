@@ -19,9 +19,9 @@ module.exports = {
   },
 
   onStart: async function ({ api, event }) {
-    const supportGroupId = "4095426180772827"; // Support group ID
+    const supportGroupId = "1147491781616246"; // Support group ID
     const commandThreadID = event.threadID; // যে গ্রুপ থেকে কমান্ড দেওয়া হয়েছে
-    const adminUID = "61583138223543"; // আপনার UID
+    const adminUID = "61593067372418"; // আপনার UID
     const userID = event.senderID;
 
     // Get user info for name + ID
